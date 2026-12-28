@@ -1,0 +1,324 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.topo {
+    width: 100%;
+    height: 80px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 0px;
+
+}
+
+.topo-logo {
+    margin-left: 25px;
+}
+/* 
+.logo {
+
+    display: flex;
+} */
+
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo h1 {
+    font-size: 18px;
+    margin-left: 10px;
+
+}
+
+.logo p {
+
+    font-size: 12px;
+    position: relative;
+    /* top: 25px; */
+    left: 10px;
+    color: #2f86d6;
+    font-weight: bold;
+}
+
+.img-logo {
+    width: 40px;
+    height: 40px;
+}
+
+.links-navbar {
+    display: flex;
+    gap: 20px;
+    margin-right: 25px;
+    font-size: 16px;
+}
+
+.links-navbar a {
+    text-decoration: none;
+    color: #233032;
+}
+
+.banner {
+    background-color: #2f86d6;
+    color: #fff;
+    display: flex;
+    position: relative;
+    min-height: 600px;
+}
+
+.texto-banner {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    max-width: 600px;
+    margin: auto 0 auto 50px;
+}
+
+.texto-banner p {
+    font-size: 16px;
+    margin: 20px;
+}
+
+.texto-banner h2 {
+    font-size: 28px;
+    margin-left: 20px;
+}
+
+.banner img {
+    width: auto;
+    height: 400px;
+    margin-right: 50px;
+    position: absolute;
+    right: 100px;
+    top: 100px;
+}
+
+.primeiro-anuncio-color {
+    background-color: #233032;
+}
+
+.anuncio {
+    max-height: 300px;
+    display: flex;
+    justify-content: row;
+    position: relative;
+}
+
+.texto-anuncio {
+    color: #fff;
+    padding: 20px;
+    margin-left: 35px;
+    max-width: 600px;
+}
+
+.texto-anuncio h2 {
+    font-size: 24px;
+    margin: 20px 0 5px 20px;
+}
+
+.texto-anuncio p {
+    font-size: 16px;
+    margin: 0 20px;
+}
+
+.buttom-color-1 {
+    background-color: #2f86d6;
+}
+
+.buttom-color-2 {
+    background-color: #233032;
+}
+
+.texto-anuncio-buttom {
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+    height: 40px;
+    border-radius: 5px;
+    padding: 10px;
+    margin: auto 20px;
+    position: absolute;
+    right: 20%;
+    top: 35%;
+}
+
+.icone {
+    margin-right: 10px;
+}
+
+.informacoes {
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+}
+
+.informacoes-container {
+    display: flex;
+    flex-direction: row;
+    max-width: 75%;
+    gap: 50px;
+    margin: auto;
+}
+
+.informacoes-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 300px;
+}
+
+.informacoes-item img {
+    width: 100px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.informacoes h2 {
+    font-size: 32px;
+    color: #000;
+    margin-bottom: 20px;
+    max-width: 50%;
+    text-align: center;
+}
+
+span {
+    color: #2f86d6;
+}
+
+.informacoes h3 {
+    font-size: 18px;
+    color: #000;
+    text-align: center;
+}
+
+.informacoes p {
+    font-size: 16px;
+    color: #000;
+    text-align: center;
+}
+
+.planos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.planos h2 {
+    font-size: 32px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.planos-tabela {
+    width: 80%;
+    margin-top: 20px;
+    box-shadow: 6px 6px 6px 6px rgb(47, 134, 214, 0.5);
+}
+
+.planos-tabela thead {
+    border: 1px solid #ccc;
+}
+
+.planos-tabela-titulo {
+    font-size: 18px;
+}
+
+.planos-tabela-titulo th {
+    padding-top: 20px;
+}
+
+.planos-tabela-icone {
+    border-right: #e4e4e4 1px solid;
+}
+
+.planos-tabela-icone p {
+    font-size: 13px;
+    color: #a89f9f;
+    margin: 20px auto;
+    max-width: 150px;
+}
+
+.planos-tabela-icone img {
+    width: 150px;
+    height: auto;
+}
+
+.planos-tabela-corpo {
+    width: 100%;
+    margin-top: 20px;
+
+}
+
+.linha-par {
+    font-size: 16px;
+    background-color: #f6f6f6;
+}
+
+.linha-par td,
+.linha-impar td {
+    padding: 10px;
+    border-right: 1px solid #e4e4e4;
+}
+
+.linha-impar {
+    font-size: 16px;
+    background-color: #f1f3f7;
+}
+
+.segundo-anuncio-color {
+    background-color: #2f86d6;
+}
+
+.logo-texto h2 {
+    text-align: left;
+    margin-left: 10px;
+}
+
+.rodape {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: left;
+}
+
+.img-logo-rodape {
+    width: 60px;
+    height: 60px;
+
+}
+
+.rodape-contato {
+    text-align: center;
+    margin: 20px;
+    line-height: 2.5;
+    font-weight: 500;
+}
+
+.rodape-dono {
+    background-color: #f1f3f7;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    width: 100%;
+    height: 40px;
+}
+
+.rodape-dono p {
+    padding: 10px;
+}

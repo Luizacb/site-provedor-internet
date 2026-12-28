@@ -1,0 +1,159 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.topo {
+    width: 100%;
+    height: 80px;
+    background-color: #2f86d6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 0px;
+
+}
+
+.topo-logo {
+    margin-left: 25px;
+}
+
+
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo h1 {
+    font-size: 18px;
+    margin-left: 10px;
+
+}
+
+.logo p {
+
+    font-size: 12px;
+    position: relative;
+    /* top: 25px; */
+    left: 10px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.img-logo {
+    width: 40px;
+    height: 40px;
+}
+
+.links-navbar {
+    display: flex;
+    gap: 20px;
+    margin-right: 25px;
+    font-size: 16px;
+}
+
+.links-navbar a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.planos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 50px;
+    padding: 20px;
+}
+
+.planos-tabela {
+    width: 80%;
+    margin-top: 20px;
+}
+
+.planos-tabela-cabecalho {
+    padding: 10px;
+    background-color: #f1f3f7;
+}
+
+.planos-tabela-cabecalho p {
+    font-size: 12px;
+    padding-bottom: 5px;
+    color: #a4a6a8;
+}
+
+.planos-tabela-cabecalho h3 {
+    font-size: 18px;
+    color: #000;
+    font-weight: bolder;
+}
+
+.planos-tabela-celula {
+    background-color: #f1f3f7;
+    padding: 10px;
+    text-align: left;
+    font-weight: 700;
+    font-size: 14px;
+    color: #313131;
+}
+
+.bolinha-azul {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #2f86d6;
+    border-radius: 50%;
+}
+
+span {
+    color: #2f86d6;
+}
+
+.logo-texto h2 {
+    text-align: left;
+    margin-left: 10px;
+}
+
+.rodape {
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+    background-color: #2f86d6;
+}
+
+.rodape-logo {
+    padding-top: 20px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.img-logo-rodape {
+    width: 60px;
+    height: 60px;
+
+}
+
+.rodape-contato {
+    text-align: center;
+    margin: 20px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.rodape-dono {
+    background-color: #f1f3f7;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    width: 100%;
+    height: 40px;
+}
+
+.rodape-dono p {
+    padding: 10px;
+}
